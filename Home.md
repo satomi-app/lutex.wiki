@@ -1,5 +1,5 @@
 ## このアプリについて
-[Boardnote](https://apps.apple.com)は間違えた盤面を記録して復習できるアプリです。  
+[Lutex](https://apps.apple.com)は間違えた盤面を記録して復習できるアプリです。  
 
 ## ページ一覧
 * [[よくある質問]]  
